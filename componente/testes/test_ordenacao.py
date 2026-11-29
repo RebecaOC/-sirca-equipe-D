@@ -4,8 +4,10 @@ Testes da ordenação própria. Rodar na pasta do projeto:
 Cada teste usa assert: se algo estiver errado, o programa para e mostra qual.
 Todos os dados são fictícios.
 """
+import sys
+import os
 import random
-import _caminho  # noqa: F401
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
 
 from ordenacao import (buscar_por_nome, chave_do_registro, esta_ordenada,
                        normalizar, ordenar_por_campo)
