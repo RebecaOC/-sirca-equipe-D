@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """Testes de busca.py, indice.py e carregador.py. Dados ficticios."""
+import sys
+import os
 import unittest
 from datetime import date
 
-import _caminho  # noqa: F401
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src"))
 import busca
 import carregador
 import indice
